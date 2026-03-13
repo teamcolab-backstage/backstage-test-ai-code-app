@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-code-app-test
+  title: "ai-code-app-test"
+  description: An LLM-powered code generation application
+  tags: [ai, python, llamacpp, vllm, codegen, gradio]
+  annotations:
+    github.com/project-slug: testdemorepo/ai-code-app-test
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: ai-code-app-test
+    backstage.io/kubernetes-namespace: development
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/guest
+  system: migration team
